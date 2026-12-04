@@ -24011,6 +24011,60 @@
             "generalist"
         ]
     },
+    "Qwen/Qwen4-35B-A3B": {
+        "name": "Qwen/Qwen4-35B-A3B",
+        "model_name": "Qwen4-35B-A3B",
+        "baseline": "",
+        "parameters": 18000000000,
+        "description": "",
+        "version": "1",
+        "style": "chat",
+        "nsfw": false,
+        "display_name": "Qwen4 35B A3B",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "tags": [
+            "18B",
+            "chat",
+            "generalist"
+        ],
+        "instruct_format": "ChatML"
+    },
+    "aphrodite/Qwen/Qwen4-35B-A3B": {
+        "name": "aphrodite/Qwen/Qwen4-35B-A3B",
+        "model_name": "Qwen4-35B-A3B",
+        "baseline": "",
+        "parameters": 18000000000,
+        "description": "",
+        "version": "1",
+        "style": "chat",
+        "nsfw": false,
+        "display_name": "Qwen4 35B A3B",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "tags": [
+            "18B",
+            "chat",
+            "generalist"
+        ],
+        "instruct_format": "ChatML"
+    },
+    "koboldcpp/Qwen4-35B-A3B": {
+        "name": "koboldcpp/Qwen4-35B-A3B",
+        "model_name": "Qwen4-35B-A3B",
+        "baseline": "",
+        "parameters": 18000000000,
+        "description": "",
+        "version": "1",
+        "style": "chat",
+        "nsfw": false,
+        "display_name": "Qwen4 35B A3B",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "tags": [
+            "18B",
+            "chat",
+            "generalist"
+        ],
+        "instruct_format": "ChatML"
+    },
     "Qwen/QwQ-32B-Preview": {
         "name": "Qwen/QwQ-32B-Preview",
         "model_name": "QwQ-32B-Preview",
