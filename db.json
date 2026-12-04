@@ -27005,6 +27005,60 @@
             "30B"
         ]
     },
+    "SicariusSicariiStuff/Tiamat_70B": {
+        "name": "SicariusSicariiStuff/Tiamat_70B",
+        "model_name": "Tiamat_70B",
+        "baseline": "meta-llama/Llama-3.1-70B",
+        "parameters": 70000000000,
+        "description": "MONSTROUSLY creative, with massive swipe diversity, for roleplay and adventure.",
+        "version": "1",
+        "style": "chat",
+        "nsfw": false,
+        "display_name": "Tiamat 70B",
+        "url": "https://huggingface.co/SicariusSicariiStuff/Tiamat_70B",
+        "tags": [
+            "70B",
+            "chat",
+            "roleplay"
+        ],
+        "instruct_format": "Llama3"
+    },
+    "aphrodite/SicariusSicariiStuff/Tiamat_70B": {
+        "name": "aphrodite/SicariusSicariiStuff/Tiamat_70B",
+        "model_name": "Tiamat_70B",
+        "baseline": "meta-llama/Llama-3.1-70B",
+        "parameters": 70000000000,
+        "description": "MONSTROUSLY creative, with massive swipe diversity, for roleplay and adventure.",
+        "version": "1",
+        "style": "chat",
+        "nsfw": false,
+        "display_name": "Tiamat 70B",
+        "url": "https://huggingface.co/SicariusSicariiStuff/Tiamat_70B",
+        "tags": [
+            "70B",
+            "chat",
+            "roleplay"
+        ],
+        "instruct_format": "Llama3"
+    },
+    "koboldcpp/Tiamat_70B": {
+        "name": "koboldcpp/Tiamat_70B",
+        "model_name": "Tiamat_70B",
+        "baseline": "meta-llama/Llama-3.1-70B",
+        "parameters": 70000000000,
+        "description": "MONSTROUSLY creative, with massive swipe diversity, for roleplay and adventure.",
+        "version": "1",
+        "style": "chat",
+        "nsfw": false,
+        "display_name": "Tiamat 70B",
+        "url": "https://huggingface.co/SicariusSicariiStuff/Tiamat_70B",
+        "tags": [
+            "70B",
+            "chat",
+            "roleplay"
+        ],
+        "instruct_format": "Llama3"
+    },
     "SicariusSicariiStuff/Tinybra_13B": {
         "name": "SicariusSicariiStuff/Tinybra_13B",
         "model_name": "Tinybra_13B",
